@@ -169,19 +169,19 @@
     });
     oranYaz();
 
-    // Bölüm ilk görünüşünde kendini çalıştırır — ziyaretçi boş bir form yerine
-    // hazır bir karar görsün. Açıklama İSTENMEZ: sayılar uçta bedava üretiliyor,
+    // Bölüm açılışta kendini çalıştırır — ziyaretçi boş bir form yerine hazır
+    // bir karar görsün. Açıklama İSTENMEZ: sayılar uçta bedava üretiliyor,
     // cümleyi yazdırmak Gemini'nin günlük kotasından yiyor. Cümle ancak
     // ziyaretçi DEĞERLENDİR'e bastığında geliyor.
-    if ("IntersectionObserver" in window) {
-      var gozcu = new IntersectionObserver(function (girdiler) {
-        if (girdiler.some(function (g) { return g.isIntersecting; })) {
-          gozcu.disconnect();
-          calistir(false);
-        }
-      }, { rootMargin: "120px" });
-      gozcu.observe(form);
-    }
+    //
+    // Bunu IntersectionObserver'a bağlamıştım ki yalnız bölüme inen ziyaretçi
+    // istek harcasın. Sessizce çuvalladı: kesişim hesabı yapmayan bağlamlarda
+    // (gizli sekme, gömülü görünüm, arka planda bırakılmış sayfa) gözcü hiç
+    // ateşlenmiyor ve bölüm sonsuza kadar giriş metninde kalıyor — canlı sitede
+    // ölçüldü, görüş alanının ortasındaki forma yeni bir gözcü bile ateşlemedi.
+    // Bir isteği kurtarmak için sessiz bir arıza yolu açmaya değmez; istek
+    // zaten kota harcamıyor.
+    setTimeout(function () { calistir(false); }, 0);
 
     form.addEventListener("submit", function (e) {
       e.preventDefault();

@@ -399,19 +399,43 @@
             Notion'ı <b>araç olarak</b> sorgulayıp soruları yanıtlar. Hafızalı LLM ajanı + komut arayüzü.</p></span>
         <span class="st st--ok">TAMAMLANDI</span>
       </a>
-      <a class="wo" href="https://github.com/senasayginsenyuz/car-price-linear-regression" target="_blank" rel="noopener" aria-label="İE-2603 · Sıfırdan Doğrusal Regresyon — GitHub deposu">
+      <a class="wo" href="https://github.com/senasayginsenyuz/makine-arizasi-tahmini" target="_blank" rel="noopener" aria-label="İE-2603 · Makine Arızası Tahmini — GitHub deposu">
         <span class="wo__n">İE-2603</span>
+        <span class="wo__b"><b>Makine Arızası Tahmini</b><i>RANDOM FOREST · XGBOOST · SHAP · CANLI DEMO</i>
+          <p>AI4I 2020 veri seti; 10.000 kayıt, %3,4 arıza oranı — yani dengesiz sınıf.
+            Hedef sızıntısı tespit edilip çıkarıldı; lojistik regresyon, karar ağacı,
+            rastgele orman ve XGBoost katmanlı 5 katlı çapraz doğrulamayla karşılaştırıldı.
+            Veri seti belgelerinden türetilen iki fiziksel özellik — sıcaklık farkı ve
+            mekanik güç — F1'i <b>0,66'dan 0,85'e</b> çıkardı; <b>kaçan arıza 32'den 15'e</b> indi.
+            Model davranışı SHAP ile doğrulandı; tarayıcıda çalışan demo yayında.</p></span>
+        <span class="st st--ok">TAMAMLANDI</span>
+      </a>
+      <a class="wo" href="https://github.com/senasayginsenyuz/late-delivery-agent" target="_blank" rel="noopener" aria-label="İE-2604 · Gecikme Karar Ajanı — GitHub deposu">
+        <span class="wo__n">İE-2604</span>
+        <span class="wo__b"><b>Gecikme Karar Ajanı</b><i>UÇTA XGBOOST · MALİYET EŞİĞİ · GEMINI</i>
+          <p>İE-2601'in modelini karar veren bir sisteme bağlar — yukarıdaki OP-25 bölümü
+            bunun canlı hâli. 200 ağaç saf JavaScript'e taşındı, uçta çalışıyor; 5.000 test
+            satırında Python'daki orijinaliyle fark 1,9·10⁻⁷. Eşiği planlamacının maliyet
+            yapısından seçer ve <b>kendi katkısının olmadığı yeri söyler</b>: yalnız Shipping
+            Mode'a bakan 4 satırlık tablo siparişlerin %99,03'ünde aynı kararı veriyor.</p></span>
+        <span class="st st--live">CANLI</span>
+      </a>
+      <a class="wo" href="https://github.com/senasayginsenyuz/car-price-linear-regression" target="_blank" rel="noopener" aria-label="İE-2605 · Sıfırdan Doğrusal Regresyon — GitHub deposu">
+        <span class="wo__n">İE-2605</span>
         <span class="wo__b"><b>Sıfırdan Doğrusal Regresyon</b><i>NUMPY · GRADYAN İNİŞİ</i>
           <p>Maliyet fonksiyonu, gradyan ve güncelleme kuralı elle yazıldı — kütüphane kısayolu yok.</p></span>
         <span class="st st--ok">TAMAMLANDI</span>
       </a>
       <div class="wo wo--q">
-        <span class="wo__n">İE-2604</span>
+        <span class="wo__n">İE-2606</span>
         <span class="wo__b"><b>Üretim Çizelgeleme Optimizasyonu</b><i>OR-TOOLS · MILP</i>
           <p>Kısıtlı makine ve iş gücü altında üretim sıralamasının matematiksel optimizasyonu.</p></span>
         <span class="st">KUYRUKTA · 2026 Q4</span>
       </div>
     </div>
+    <p class="kaynak">Makine arızası tahmini demosu tarayıcıda çalışıyor —
+      Python yok, model istemcide: <a href="/makine-arizasi-tahmini/demo/"
+      target="_blank" rel="noopener">senasayginsenyuz.com/makine-arizasi-tahmini/demo ↗</a></p>
   </section>
 
   <!-- ══ OP-50 ══ -->
@@ -421,15 +445,19 @@
       <div class="rt2 rt2--h"><span>DÖNEM</span><span>İSTASYON</span><span>DURUM</span></div>
       <div class="rt2 rt2--on">
         <span class="rt2__d">ŞUB 2024 →</span>
-        <span class="rt2__b"><b>Yapay zekâ ve veri · yeniden uzmanlaşma</b><i>UZAKTAN · TAM ZAMANLI · TÜRKİYE / SIRBİSTAN</i>
-          <ul><li><b>Uçtan uca ML projesi ve 33 düğümlü yapay zekâ ajanı</b> — ikisi de yayında</li>
+        <span class="rt2__b"><b>Yapay zekâ ve veri · yeniden uzmanlaşma</b><i>UZAKTAN · TAM ZAMANLI</i>
+          <ul><li><b>Üç uygulamalı ML projesi</b> — geç teslimat tahmini, 33 düğümlü ajan
+                tabanlı doküman kontrol akışı ve canlı demolu makine arızası tahmini; üçü de
+                GitHub'da açık kaynak</li>
               <li>Machine Learning Specialization — Stanford &amp; DeepLearning.AI</li>
+              <li>Huawei Student Developers veri bilimi ve makine öğrenmesi bootcamp'i —
+                Türkiye Yapay Zekâ Akademisi</li>
               <li>ECBA® iş analizi sertifikası — IIBA</li>
               <li>Veri Analizi Okulu (YÖK · Marmara / ODTÜ / İTÜ / Boğaziçi) — iki yapay zekâ
                 modülü, ~85'er saat:
                 üretken yapay zekâ ve büyük dil modelleri; denetimli ve denetimsiz öğrenme;
                 veri analizini hızlandıran araçlar</li>
-              <li>Python for Everybody (PY4E) — University of Michigan</li></ul></span>
+              <li>Python for Everybody (PY4E) uzmanlığı, 5 kurs — University of Michigan</li></ul></span>
         <span class="st st--live">DEVAM</span>
       </div>
       <div class="rt2">
@@ -465,9 +493,9 @@
     <div class="inv">
       <div class="inv__c">
         <div class="inv__h"><span class="dotk" aria-hidden="true"></span>YAPAY ZEKÂ / VERİ</div>
-        <div class="inv__i"><b>Python &amp; SQL</b><span>pandas · scikit-learn · XGBoost</span></div>
+        <div class="inv__i"><b>Python &amp; SQL</b><span>pandas · NumPy · scikit-learn · XGBoost · MSSQL / T-SQL</span></div>
         <div class="inv__i"><b>LLM &amp; ajan</b><span>Gemini API · n8n · araç kullanımı, hafıza</span></div>
-        <div class="inv__i"><b>Model &amp; eşik</b><span>değerlendirme, eşik ayarı, anomali tespiti</span></div>
+        <div class="inv__i"><b>Model &amp; eşik</b><span>değerlendirme, eşik ayarı, anomali tespiti, öneri sistemleri</span></div>
         <div class="inv__i"><b>Görselleştirme</b><span>Power BI · IBM Cognos · Excel</span></div>
       </div>
       <div class="inv__c">
@@ -490,14 +518,20 @@
 
   <!-- ══ OP-70 ══ -->
   <section class="wrap op" id="op70">
-    <h2 class="oph"><span class="opn">OP-70</span>BELGE VE EĞİTİM<em>sekiz belge · 2023 → 2026</em></h2>
+    <h2 class="oph"><span class="opn">OP-70</span>BELGE VE EĞİTİM<em>on dört belge · 2023 → 2026</em></h2>
     <div class="pan">
       <div class="cert"><span>2026</span><b>Machine Learning Specialization</b><i>STANFORD / DEEPLEARNING.AI</i></div>
+      <div class="cert"><span>2026</span><b>Python for Everybody (PY4E) Uzmanlığı — 5 kurs</b><i>UNIVERSITY OF MICHIGAN · COURSERA</i></div>
+      <div class="cert"><span>2026</span><b>Huawei Student Developers Veri Bilimi ve Makine Öğrenmesi Bootcamp</b><i>TÜRKİYE YAPAY ZEKÂ AKADEMİSİ</i></div>
       <div class="cert"><span>2026</span><b>Yapay Zekâ ve Makine Öğrenmesi — Veri Analizi Okulu</b><i>YÖK · MARMARA / ODTÜ / İTÜ / BOĞAZİÇİ</i></div>
       <div class="cert"><span>2026</span><b>Yapay Zekâ ve Kolaylaştırıcı Araçlar — Veri Analizi Okulu</b><i>YÖK · MARMARA / ODTÜ / İTÜ / BOĞAZİÇİ</i></div>
+      <div class="cert"><span>2026</span><b>Büyük Dil Modelleri (LLM)</b><i>TÜRKİYE YAPAY ZEKÂ AKADEMİSİ</i></div>
       <div class="cert"><span>2025</span><b>Entry Certificate in Business Analysis — ECBA®</b><i>IIBA</i></div>
-      <div class="cert"><span>2025</span><b>Python for Everybody (PY4E)</b><i>UNIVERSITY OF MICHIGAN</i></div>
+      <div class="cert"><span>2025</span><b>Introduction to Business Analysis</b><i>IBM · COURSERA</i></div>
+      <div class="cert"><span>2025</span><b>Data Visualization and Dashboards with Excel and Cognos</b><i>IBM · COURSERA</i></div>
+      <div class="cert"><span>2025</span><b>Excel Basics for Data Analysis</b><i>IBM · COURSERA</i></div>
       <div class="cert"><span>2025</span><b>Uçtan Uca SQL Server Eğitimi</b><i>UDEMY</i></div>
+      <div class="cert"><span>2024</span><b>Uygulamalarla SQL Öğreniyorum</b><i>BTK AKADEMİ</i></div>
       <div class="cert"><span>2023</span><b>İş Analistliği Uzmanlık Sertifikası</b><i>İSTANBUL TEKNİK ÜNİVERSİTESİ</i></div>
       <div class="cert"><span>2023</span><b>Business Analyst Practicum</b><i>PATİKA.DEV &amp; FMSS BİLİŞİM</i></div>
     </div>

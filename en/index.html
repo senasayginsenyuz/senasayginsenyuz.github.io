@@ -391,19 +391,44 @@
             A memory-backed LLM agent with a command interface.</p></span>
         <span class="st st--ok">COMPLETE</span>
       </a>
-      <a class="wo" href="https://github.com/senasayginsenyuz/car-price-linear-regression" target="_blank" rel="noopener" aria-label="WO-2603 · Linear Regression From Scratch — GitHub repository">
+      <a class="wo" href="https://github.com/senasayginsenyuz/makine-arizasi-tahmini" target="_blank" rel="noopener" aria-label="WO-2603 · Machine Failure Prediction — GitHub repository">
         <span class="wo__n">WO-2603</span>
+        <span class="wo__b"><b>Machine Failure Prediction</b><i>RANDOM FOREST · XGBOOST · SHAP · LIVE DEMO</i>
+          <p>AI4I 2020 dataset; 10,000 records at a 3.4% failure rate — an imbalanced problem.
+            Target leakage was detected and removed, then logistic regression, a decision tree,
+            random forest and XGBoost were compared under stratified 5-fold cross-validation.
+            Two physics-based features derived from the dataset documentation — temperature delta
+            and mechanical power — lifted F1 from <b>0.66 to 0.85</b> and cut
+            <b>missed failures from 32 to 15</b>. Model behaviour was validated with SHAP, and
+            the demo runs in the browser.</p></span>
+        <span class="st st--ok">COMPLETE</span>
+      </a>
+      <a class="wo" href="https://github.com/senasayginsenyuz/late-delivery-agent" target="_blank" rel="noopener" aria-label="WO-2604 · Late Delivery Decision Agent — GitHub repository">
+        <span class="wo__n">WO-2604</span>
+        <span class="wo__b"><b>Late Delivery Decision Agent</b><i>XGBOOST AT THE EDGE · COST THRESHOLD · GEMINI</i>
+          <p>Connects WO-2601's model to a system that decides — the OP-25 section above is it,
+            running live. The 200 trees were ported to plain JavaScript and run at the edge;
+            across 5,000 test rows they differ from the Python original by 1.9·10⁻⁷. It picks the
+            threshold from the planner's cost structure and <b>says when it is not earning its
+            keep</b>: a four-row table on Shipping Mode alone makes the same call on 99.03% of orders.</p></span>
+        <span class="st st--live">LIVE</span>
+      </a>
+      <a class="wo" href="https://github.com/senasayginsenyuz/car-price-linear-regression" target="_blank" rel="noopener" aria-label="WO-2605 · Linear Regression From Scratch — GitHub repository">
+        <span class="wo__n">WO-2605</span>
         <span class="wo__b"><b>Linear Regression From Scratch</b><i>NUMPY · GRADIENT DESCENT</i>
           <p>Cost function, gradient and the update rule written by hand — no library shortcut.</p></span>
         <span class="st st--ok">COMPLETE</span>
       </a>
       <div class="wo wo--q">
-        <span class="wo__n">WO-2604</span>
+        <span class="wo__n">WO-2606</span>
         <span class="wo__b"><b>Production Scheduling Optimisation</b><i>OR-TOOLS · MILP</i>
           <p>Mathematical optimisation of the production sequence under constrained machines and labour.</p></span>
         <span class="st">QUEUED · Q4 2026</span>
       </div>
     </div>
+    <p class="kaynak">The machine-failure demo runs in the browser — no Python, the model
+      ships to the client: <a href="/makine-arizasi-tahmini/demo/"
+      target="_blank" rel="noopener">senasayginsenyuz.com/makine-arizasi-tahmini/demo ↗</a></p>
   </section>
 
   <!-- ══ OP-50 ══ -->
@@ -413,15 +438,19 @@
       <div class="rt2 rt2--h"><span>PERIOD</span><span>STATION</span><span>STATUS</span></div>
       <div class="rt2 rt2--on">
         <span class="rt2__d">FEB 2024 →</span>
-        <span class="rt2__b"><b>AI and data · reskilling</b><i>REMOTE · FULL-TIME · TÜRKİYE / SERBIA</i>
-          <ul><li><b>End-to-end ML project and a 33-node AI agent</b> — both published</li>
+        <span class="rt2__b"><b>AI and data · reskilling</b><i>REMOTE · FULL-TIME</i>
+          <ul><li><b>Three applied ML projects</b> — late-delivery prediction, a 33-node
+                agentic document-control workflow, and machine-failure prediction with a live
+                demo; all three open-source on GitHub</li>
               <li>Machine Learning Specialization — Stanford &amp; DeepLearning.AI</li>
+              <li>Huawei Student Developers data science and machine learning bootcamp —
+                Turkish AI Academy</li>
               <li>ECBA® business analysis certification — IIBA</li>
               <li>Data Analysis School (YÖK · Marmara / METU / ITU / Boğaziçi) — two AI
                 modules, ~85 h each:
                 generative AI and large language models; supervised and unsupervised learning;
                 tooling that speeds up data analysis</li>
-              <li>Python for Everybody (PY4E) — University of Michigan</li></ul></span>
+              <li>Python for Everybody (PY4E) Specialization, 5 courses — University of Michigan</li></ul></span>
         <span class="st st--live">ONGOING</span>
       </div>
       <div class="rt2">
@@ -457,9 +486,9 @@
     <div class="inv">
       <div class="inv__c">
         <div class="inv__h"><span class="dotk" aria-hidden="true"></span>AI / DATA</div>
-        <div class="inv__i"><b>Python &amp; SQL</b><span>pandas · scikit-learn · XGBoost</span></div>
+        <div class="inv__i"><b>Python &amp; SQL</b><span>pandas · NumPy · scikit-learn · XGBoost · MSSQL / T-SQL</span></div>
         <div class="inv__i"><b>LLM &amp; agent</b><span>Gemini API · n8n · tool use, memory</span></div>
-        <div class="inv__i"><b>Model &amp; threshold</b><span>evaluation, threshold tuning, anomaly detection</span></div>
+        <div class="inv__i"><b>Model &amp; threshold</b><span>evaluation, threshold tuning, anomaly detection, recommenders</span></div>
         <div class="inv__i"><b>Visualisation</b><span>Power BI · IBM Cognos · Excel</span></div>
       </div>
       <div class="inv__c">
@@ -482,15 +511,21 @@
 
   <!-- ══ OP-70 ══ -->
   <section class="wrap op" id="op70">
-    <h2 class="oph"><span class="opn">OP-70</span>CERTIFICATES &amp; TRAINING<em>eight certificates · 2023 → 2026</em></h2>
+    <h2 class="oph"><span class="opn">OP-70</span>CERTIFICATES &amp; TRAINING<em>fourteen certificates · 2023 → 2026</em></h2>
     <div class="pan">
       <div class="cert"><span>2026</span><b>Machine Learning Specialization</b><i>STANFORD / DEEPLEARNING.AI</i></div>
+      <div class="cert"><span>2026</span><b>Python for Everybody (PY4E) Specialization — 5 courses</b><i>UNIVERSITY OF MICHIGAN · COURSERA</i></div>
+      <div class="cert"><span>2026</span><b>Huawei Student Developers Data Science &amp; ML Bootcamp</b><i>TURKISH AI ACADEMY</i></div>
       <div class="cert"><span>2026</span><b>Artificial Intelligence and Machine Learning — Data Analysis School</b><i>YÖK · MARMARA / METU / ITU / BOĞAZİÇİ</i></div>
       <div class="cert"><span>2026</span><b>Artificial Intelligence and Enabling Tools — Data Analysis School</b><i>YÖK · MARMARA / METU / ITU / BOĞAZİÇİ</i></div>
+      <div class="cert"><span>2026</span><b>Large Language Models (LLM)</b><i>TURKISH AI ACADEMY</i></div>
       <div class="cert"><span>2025</span><b>Entry Certificate in Business Analysis — ECBA®</b><i>IIBA</i></div>
-      <div class="cert"><span>2025</span><b>Python for Everybody (PY4E)</b><i>UNIVERSITY OF MICHIGAN</i></div>
+      <div class="cert"><span>2025</span><b>Introduction to Business Analysis</b><i>IBM · COURSERA</i></div>
+      <div class="cert"><span>2025</span><b>Data Visualization and Dashboards with Excel and Cognos</b><i>IBM · COURSERA</i></div>
+      <div class="cert"><span>2025</span><b>Excel Basics for Data Analysis</b><i>IBM · COURSERA</i></div>
       <div class="cert"><span>2025</span><b>End-to-End SQL Server Training</b><i>UDEMY</i></div>
-      <div class="cert"><span>2023</span><b>Business Analysis Specialist Certificate</b><i>ISTANBUL TECHNICAL UNIVERSITY</i></div>
+      <div class="cert"><span>2024</span><b>Learning SQL with Applications</b><i>BTK ACADEMY</i></div>
+      <div class="cert"><span>2023</span><b>Business Analysis Expertise Certificate</b><i>ISTANBUL TECHNICAL UNIVERSITY</i></div>
       <div class="cert"><span>2023</span><b>Business Analyst Practicum</b><i>PATİKA.DEV &amp; FMSS BİLİŞİM</i></div>
     </div>
   </section>
